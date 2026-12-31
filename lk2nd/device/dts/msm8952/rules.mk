@@ -28,6 +28,7 @@ ADTBS += \
 	$(LOCAL_DIR)/sdm429-lenovo-tbx505x.dtb \
 	$(LOCAL_DIR)/sdm429-samsung-gtowifi.dtb \
 	$(LOCAL_DIR)/sdm429w-fossil-hoki.dtb \
+	$(LOCAL_DIR)/sdm439-qrd-0.dtb \
 	$(LOCAL_DIR)/sdm439-qrd-2.dtb \
 	$(LOCAL_DIR)/sdm439-xiaomi-olive.dtb \
 	$(LOCAL_DIR)/qm215-mtp.dtb \
@@ -35,3 +36,6 @@ ADTBS += \
 DTBS += \
 	$(LOCAL_DIR)/msm8917-huawei-agassi.dtb \
 	$(LOCAL_DIR)/msm8917-huawei-kobe.dtb \
+
+QCDTBS += \
+	$(LOCAL_DIR)/msm8917-mtp.dtb \
